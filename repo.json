@@ -1,1 +1,8 @@
-
+{
+  "schemaVersion": 1,
+  "identifier": "maiphat3105.com",
+  "name": "KHO PATCH 3105",
+  "description": "Kho lưu trữ Patch 3105",
+  "accentColor": "#D92335",
+  "packages": []
+}
